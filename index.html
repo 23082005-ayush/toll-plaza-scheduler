@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Toll Plaza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🚦 Smart Toll Plaza Management System</h1>
+
+<div class="card">
+    <h2>Add Vehicle</h2>
+
+    <input type="text" id="vehicle" placeholder="Vehicle Number">
+
+    <select id="type">
+        <option value="Regular">Regular</option>
+        <option value="VIP">VIP</option>
+        <option value="Emergency">Emergency</option>
+    </select>
+
+    <input type="number" id="arrival" placeholder="Arrival Time">
+    <input type="number" id="burst" placeholder="Processing Time">
+
+    <button id="addBtn">Add Vehicle</button>
+</div>
+
+<div class="card">
+    <h2>Controls</h2>
+    <button id="nextBtn">Process Next</button>
+    <button id="runBtn">Run Full System</button>
+</div>
+
+<div class="card">
+    <h2>Queue</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Vehicle</th><th>Type</th>
+                <th>Priority</th><th>Arrival</th>
+            </tr>
+        </thead>
+        <tbody id="queueTable"></tbody>
+    </table>
+</div>
+
+<div class="card">
+    <h2>Gantt Chart</h2>
+    <div id="gantt"></div>
+</div>
+
+<div class="card">
+    <h2>Completed</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th><th>Waiting</th><th>Turnaround</th>
+            </tr>
+        </thead>
+        <tbody id="completedTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
